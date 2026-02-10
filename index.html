@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Teddy Day</title>
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(to right,#ffb6c1,#ffe4e1);
+  text-align:center;
+}
+.page{
+  display:none;
+  padding:60px 20px;
+}
+.active{
+  display:block;
+}
+button{
+  background:#ff69b4;
+  color:white;
+  border:none;
+  padding:15px 30px;
+  font-size:18px;
+  border-radius:25px;
+  cursor:pointer;
+  margin:10px;
+}
+button:hover{
+  background:#d81b60;
+}
+.teddy{
+  font-size:90px;
+}
+</style>
+
+<script>
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+</head>
+
+<body>
+
+<!-- PAGE 1 : WELCOME -->
+<div id="page1" class="page active">
+  <h1>🧸 Happy Teddy Day 🧸</h1>
+  <p>A small cute surprise for my friends 💕</p>
+  <button onclick="showPage('page2')">Enter Surprise</button>
+</div>
+
+<!-- PAGE 2 : FRIENDS -->
+<div id="page2" class="page">
+  <h2>💗 My Teddy Friends 💗</h2>
+  <button onclick="showPage('page3')">Harika 🧸</button><br>
+  <button onclick="showPage('page3')">Chandana 🧸</button><br>
+  <button onclick="showPage('page3')">Renuka 🧸</button><br><br>
+  <button onclick="showPage('page1')">⬅ Back</button>
+</div>
+
+<!-- PAGE 3 : MESSAGE -->
+<div id="page3" class="page">
+  <div class="teddy">🧸</div>
+  <h1>Happy Teddy Day 💖</h1>
+  <p>
+    A teddy is not just a toy,  
+    it’s a symbol of love, care & friendship 🤍<br><br>
+    Thank you Harika, Chandana & Renuka  
+    for being the cutest friends ever 🧸✨
+  </p>
+  <button onclick="showPage('page2')">⬅ Back</button>
+</div>
+
+</body>
+</html>
